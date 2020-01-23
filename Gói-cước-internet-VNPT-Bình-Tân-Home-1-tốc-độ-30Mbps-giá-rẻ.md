@@ -2,7 +2,7 @@
 * Tốc độ cáp quang [30Mbps](https://vnpt24h.vn/fibervnn/goi-cuoc-cap-quang-vnpt-toc-do-30mbps-home1.html).
 * Giá cước gốc từng tháng 189.000 đồng.
 Trả trước 6 tháng tặng thêm 2 tháng 1.134.000 đồng.
-Trả trước 12 tháng tặng thêm 4 tháng 1.134.000 đồng.
+Trả trước 12 tháng tặng thêm 4 tháng 2.268.000 đồng.
 
 https://www.youtube.com/watch?v=t5kNfqtpplE&t=3s
 
